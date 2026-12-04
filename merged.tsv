@@ -1442,7 +1442,7 @@ tt7689910	movie	The Devil We Know	The Devil We Know	0	2018	\N	95	Documentary	7.8
 tt0055047	movie	King of Kings	King of Kings	0	1961	\N	168	Biography,Drama	7.0	10200	United States	2026-01-30
 tt0080025	movie	Time After Time	Time After Time	0	1979	\N	112	Adventure,Drama,Sci-Fi	7.0	21742	United States	2026-01-30
 tt0299977	movie	Hero	Ying xiong	0	2002	\N	94	Action,Adventure,Drama	7.9	196094	People's Republic of China	2026-01-30
-tt10431500	movie	Miracle in Cell No. 7	Yedinci Kogustaki Mucize	0	2019	\N	132	Drama	8.2	65360	Turkey	2026-01-30
+tt10431500	movie	Miracle in Cell No. 7	Yedinci Kogustaki Mucize	0	2019	\N	132	Drama,Romance	8.2	65360	Turkey	2026-01-30
 tt10623524	movie	Chal Mera Putt	Chal Mera Putt	0	2019	\N	124	Comedy,Drama	7.5	3357	India	2026-10-04
 tt1683526	movie	Detachment	Detachment	0	2011	\N	98	Drama	7.7	115188	United States	2026-01-30
 tt11935566	movie	Smyrna	Smyrni mou agapimeni	0	2021	\N	141	Drama,History,War	6.9	3714	Greece	2026-10-04
@@ -1864,7 +1864,7 @@ tt14022026	movie	Aa Bhi Ja O Piya	Aa Bhi Ja O Piya	0	2022	\N	102	Family,Romance	
 tt1467273	movie	The First Beautiful Thing	La prima cosa bella	0	2010	\N	122	Comedy,Drama	7.0	5711	Italy	2026-01-30
 tt1959563	movie	The Hitman's Bodyguard	The Hitman's Bodyguard	0	2017	\N	118	Action,Comedy,Crime	6.9	266390	United States	2026-01-30
 tt0996930	movie	Love Me No More	Deux jours à tuer	0	2008	\N	85	Drama,Romance	7.1	3921	France	2026-10-04
-tt36107185	movie	La Gradiva	La Gradiva	0	2026	\N	145	Drama	7.5	1715	France,Italy	2026-11-05
+tt36107185	movie	La Gradiva	La gradiva	0	2026	\N	145	Drama	7.5	1715	France,Italy	2026-11-05
 tt1934269	movie	Yossi	Yossi	0	2012	\N	84	Drama,Romance	7.0	3429	Israel	2026-10-04
 tt8722346	movie	Queen & Slim	Queen & Slim	0	2019	\N	132	Crime,Drama,Romance	7.1	37883	United States	2026-01-30
 tt1116184	movie	Jackass 3D	Jackass 3D	0	2010	\N	94	Action,Comedy,Documentary	7.0	72083	United States	2026-01-30
@@ -3113,7 +3113,7 @@ tt1588173	movie	Warm Bodies	Warm Bodies	0	2013	\N	98	Action,Adventure,Comedy	6.8
 tt5193790	movie	Another Mother's Son	Another Mother's Son	0	2017	\N	103	Biography,Drama,War	6.8	1964	United Kingdom	2026-10-04
 tt0032651	movie	Johnny Apollo	Johnny Apollo	0	1940	\N	94	Crime,Drama,Film-Noir	6.9	1785	United States	2026-10-04
 tt0056628	movie	The Stars Will Tell, Inspector Palmu	Tähdet kertovat, komisario Palmu.	0	1962	\N	100	Comedy,Crime,Thriller	7.2	1423	Finland	2026-10-04
-tt0070917	movie	The Wicker Man	The Wicker Man	0	1973	\N	88	Horror,Mystery,Thriller	7.5	108538	United Kingdom	2026-01-30
+tt0070917	movie	The Wicker Man	The Wicker Man	0	1973	\N	88	Horror,Musical,Mystery	7.5	108538	United Kingdom	2026-01-30
 tt1588170	movie	I Saw the Devil	Angmareul boatda	0	2010	\N	144	Action,Thriller	7.8	170676	South Korea	2026-01-30
 tt0887732	movie	Days and Clouds	Giorni e nuvole	0	2007	\N	118	Drama	6.9	3546	Italy,Switzerland	2026-10-04
 tt0383862	movie	Roma	Roma	0	2004	\N	155	Drama	7.4	1421	Argentina,Spain	2026-10-04
@@ -4868,7 +4868,7 @@ tt0114478	movie	Smoke	Smoke	0	1995	\N	112	Comedy,Drama	7.4	39205	United States	2
 tt0080662	movie	You Are Not Alone	Du er ikke alene	0	1978	\N	90	Drama,Romance	7.1	4574	Denmark	2026-10-04
 tt0054354	movie	Sunrise at Campobello	Sunrise at Campobello	0	1960	\N	144	Biography,Drama	6.8	1655	United States	2026-10-04
 tt0081991	movie	Rasputin	Agoniya	0	1981	\N	104	Biography,Drama,History	7.0	1879	Soviet Union	2026-10-04
-tt32909489	movie	Young Mothers	Jeunes Mères	0	2025	\N	105	Drama	7.0	2339	Belgium,France	2026-10-04
+tt32909489	movie	Young Mothers	Jeunes mères	0	2025	\N	105	Drama	7.0	2339	Belgium,France	2026-10-04
 tt0054353	movie	The Sundowners	The Sundowners	0	1960	\N	133	Drama,Western	7.1	5391	Australia,United Kingdom,United States	2026-01-30
 tt0080661	movie	Dressed to Kill	Dressed to Kill	0	1980	\N	104	Crime,Drama,Mystery	7.0	57547	United States	2026-01-30
 tt0114474	movie	Small Faces	Small Faces	0	1995	\N	108	Drama	6.8	1764	United Kingdom	2026-10-04
@@ -5570,7 +5570,7 @@ tt0066500	movie	Hope	Umut	0	1970	\N	100	Drama	7.9	4804	Turkey	2026-10-04
 tt0042530	movie	Gun Crazy	Gun Crazy	0	1950	\N	87	Crime,Drama,Film-Noir	7.6	17060	United States	2026-01-30
 tt2387806	movie	The Girl with Nine Wigs	Heute bin ich blond	0	2013	\N	115	Biography,Comedy,Drama	6.8	1984	Germany	2026-10-04
 tt0042531	movie	The Gunfighter	The Gunfighter	0	1950	\N	85	Western	7.7	14738	United States	2026-01-30
-tt4575576	movie	Christopher Robin	Christopher Robin	0	2018	\N	104	Adventure,Comedy,Drama	7.2	92398	United Kingdom,United States	2026-01-30
+tt4575576	movie	Christopher Robin	Christopher Robin	0	2018	\N	104	Adventure,Animation,Comedy	7.2	92398	United Kingdom,United States	2026-01-30
 tt0080801	movie	The Gods Must Be Crazy	The Gods Must Be Crazy	0	1980	\N	109	Adventure,Comedy	7.3	64022	Botswana,South Africa	2026-01-30
 tt44822485	movie	Norm: The Tale of Norm Macdonald	Norm: The Tale of Norm MacDonald	0	2026	\N	126	Biography,Comedy,Documentary	7.8	2667	United States	2026-10-22
 tt0055850	movie	The 47 Ronin	Chûshingura	0	1962	\N	207	Action,Drama,History	7.5	2427	Japan	2026-10-04
@@ -6599,7 +6599,7 @@ tt1567448	movie	Yahsi Bati - The Ottoman Cowboys	Yahsi Bati	0	2009	\N	112	Advent
 tt13073252	movie	The Hijacking of Flight 375	O Sequestro do Voo 375	0	2023	\N	107	Action,Drama,History	7.2	1726	Brazil	2026-10-04
 tt0052050	movie	Party Girl	Party Girl	0	1958	\N	99	Crime,Drama,Film-Noir	7.0	4186	United States	2026-10-04
 tt3010660	movie	Stromberg - The Movie	Stromberg - Der Film	0	2014	\N	123	Comedy	7.3	9500	Germany	2026-01-30
-tt32909364	movie	Mookuthi Amman 2	Mookuthi Amman 2	0	2026	\N	143	Comedy,Fantasy,Thriller	7.5	5325	India	2026-11-11
+tt32909364	movie	Mookuthi Amman 2	Mookuthi Amman 2	0	2026	\N	143	Action,Comedy,Fantasy	7.5	5325	India	2026-11-11
 tt0091670	movie	The Sacrifice	Offret Sacrificiatio	0	1986	\N	149	Drama	7.8	35996	France,Sweden,United Kingdom	2026-01-30
 tt6972140	movie	Blackmail	Blackmail	0	2018	\N	138	Comedy,Drama,Thriller	7.2	13799	India	2026-01-30
 tt1037705	movie	The Book of Eli	The Book of Eli	0	2010	\N	118	Action,Adventure,Drama	6.8	366234	United States	2026-01-30
@@ -8477,7 +8477,7 @@ tt0271857	movie	Vatsalyam	Vatsalyam	0	1993	\N	156	Drama	8.4	3743	India	2026-10-0
 tt33294533	movie	Ronth	Ronth	0	2025	\N	122	Drama	7.0	6354	India	2026-01-30
 tt3228774	movie	Cruella	Cruella	0	2021	\N	134	Adventure,Comedy,Crime	7.3	304155	United Kingdom,United States	2026-01-30
 tt2098782	movie	Pilla Zamindar	Pilla Zamindar	0	2011	\N	148	Comedy,Drama	7.8	4086	India	2026-10-04
-tt0064462	movie	I Start Counting	I Start Counting	0	1970	\N	105	Mystery,Thriller	6.9	1498	United Kingdom	2026-10-04
+tt0064462	movie	I Start Counting	I Start Counting	0	1970	\N	105	Drama,Mystery,Thriller	6.9	1498	United Kingdom	2026-10-04
 tt5275830	movie	Eat That Question: Frank Zappa in His Own Words	Eat That Question: Frank Zappa in His Own Words	0	2016	\N	93	Biography,Documentary,Music	7.5	1485	France,Germany	2026-10-04
 tt4938790	movie	Memories of the Wind	Rüzgârin Hatiralari	0	2015	\N	124	Drama	7.2	2664	France,Georgia,Germany,Turkey	2026-10-04
 tt0065780	movie	Gimme Shelter	Gimme Shelter	0	1970	\N	91	Documentary,Music,Thriller	7.8	14015	United States	2026-01-30
@@ -12048,7 +12048,7 @@ tt0049518	movie	The Silent World	Le monde du silence	0	1956	\N	86	Adventure,Docu
 tt0243609	movie	To End All Wars	To End All Wars	0	2001	\N	117	Action,Drama,War	6.9	12425	United Kingdom,United States	2026-01-30
 tt0051818	movie	King Creole	King Creole	0	1958	\N	116	Crime,Drama,Musical	7.0	7254	United States	2026-01-30
 tt1233474	movie	The Garden of Sinners: The Hollow Shrine	Gekijô ban Kara no kyôkai: Dai yon shô - Garan no dô	0	2008	\N	46	Action,Animation,Crime	7.1	2198	Japan	2026-10-04
-tt0386064	movie	Tae Guk Gi: The Brotherhood of War	Taegukgi hwinallimyeo	0	2004	\N	140	Action,Drama,Horror	8.0	42715	South Korea	2026-01-30
+tt0386064	movie	Tae Guk Gi: The Brotherhood of War	Taegukgi hwinallimyeo	0	2004	\N	140	Action,Drama,War	8.0	42715	South Korea	2026-01-30
 tt0049513	movie	Moby Dick	Moby Dick	0	1956	\N	116	Adventure,Drama	7.3	23600	United Kingdom,United States	2026-01-30
 tt5147042	movie	Unseen	Unseen	0	2016	\N	75	Crime,Documentary	6.8	1386	United States	2026-10-04
 tt0483578	movie	Love and Honor	Bushi no ichibun	0	2006	\N	122	Drama,History,Romance	7.6	4667	Japan	2026-10-04
@@ -14307,7 +14307,7 @@ tt0023369	movie	Rain	Rain	0	1932	\N	94	Drama	6.9	3577	United States	2026-10-04
 tt1988774	movie	Salt n' Pepper	Salt n' Pepper	0	2011	\N	118	Comedy,Drama,Romance	7.4	2295	India	2026-10-04
 tt4518234	movie	Cold of Kalandar	Kalandar Sogugu	0	2015	\N	130	Drama	7.5	2215	Turkey	2026-10-04
 tt4627352	movie	Shepherds and Butchers	Shepherds and Butchers	0	2016	\N	102	Crime,Drama,Mystery	6.8	3348	Germany,South Africa	2026-10-04
-tt44766123	movie	Naza	Naza	0	2026	\N	80	Documentary,War	8.3	8361	United Kingdom	2026-10-04
+tt44766123	movie	NAZA	NAZA	0	2026	\N	80	Documentary,War	8.3	8361	United Kingdom	2026-10-04
 tt39674550	movie	Dream Girl	Dream Girl	0	2026	\N	90	\N	8.3	1091	India	2026-10-04
 tt0253499	movie	The Postman	Postaci	0	1984	\N	86	Comedy	7.0	5302	Turkey	2026-01-30
 tt0408318	movie	Dark Horse	Voksne mennesker	0	2005	\N	109	Comedy,Drama,Romance	7.1	3574	Denmark,Iceland	2026-10-04

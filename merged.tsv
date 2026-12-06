@@ -64,7 +64,7 @@ tt0179813	movie	My Friend, Lefterakis	O filos mou o Lefterakis	0	1963	\N	90	Come
 tt6217608	movie	The Rider	The Rider	0	2017	\N	104	Drama,Western	7.4	22494	United States	2026-01-30
 tt8866064	movie	10 Days Before the Wedding	10 Days Before the Wedding	0	2018	\N	120	Comedy,Drama,Romance	8.0	1236	Yemen	2026-10-04
 tt14035292	movie	Kid 90	Kid 90	0	2021	\N	71	Biography,Documentary	6.9	3902	United States	2026-10-04
-tt0117589	movie	Secrets & Lies	Secrets & Lies	0	1996	\N	141	Comedy,Drama	8.0	51301	United Kingdom	2026-01-30
+tt0117589	movie	Secrets & Lies	Secrets & Lies	0	1996	\N	136	Comedy,Drama	8.0	51301	United Kingdom	2026-01-30
 tt33311069	movie	The Furious	Huo zhe yan	0	2025	\N	113	Action,Crime,Thriller	7.2	31809	Hong Kong	2026-10-04
 tt31227572	movie	Predator: Badlands	Predator: Badlands	0	2025	\N	107	Action,Adventure,Sci-Fi	7.2	175362	United States	2026-01-30
 tt6650364	movie	Carbon	Carbon	0	2018	\N	146	Adventure,Thriller	6.8	1512	India	2026-10-04
@@ -1543,7 +1543,7 @@ tt0128445	movie	Rushmore	Rushmore	0	1998	\N	93	Comedy,Drama,Romance	7.6	210508	U
 tt11718526	movie	Ninnila Ninnila	Ninnila Ninnila	0	2021	\N	118	Comedy,Romance	7.5	1681	India	2026-10-04
 tt0128442	movie	Rounders	Rounders	0	1998	\N	121	Crime,Drama	7.3	174788	United States	2026-01-30
 tt4178092	movie	The Gift	The Gift	0	2015	\N	108	Drama,Mystery,Thriller	7.0	189610	Australia,United States	2026-01-30
-tt0371746	movie	Iron Man	Iron Man	0	2008	\N	125	Action,Adventure,Sci-Fi	7.9	1261691	United States	2026-01-30
+tt0371746	movie	Iron Man	Iron Man	0	2008	\N	126	Action,Adventure,Sci-Fi	7.9	1261691	United States	2026-01-30
 tt7169514	movie	Dilili in Paris	Dilili à Paris	0	2018	\N	95	Adventure,Animation,Family	6.8	1354	Belgium,France,Germany	2026-10-04
 tt18280338	movie	Balraju	Balraju	0	2022	\N	103	Action,Drama,Mystery	7.2	1641	\N	2026-10-04
 tt8652818	movie	Violet Evergarden: The Movie	Gekijôban Vaioretto Evâgâden	0	2020	\N	140	Animation,Drama,Fantasy	8.3	15662	Japan	2026-01-30
@@ -3565,7 +3565,7 @@ tt5241760	movie	Eating You Alive	Eating You Alive	0	2018	\N	108	Documentary	7.8	
 tt0029165	movie	Love Is News	Love Is News	0	1937	\N	77	Comedy,Romance	6.9	1084	United States	2026-10-04
 tt0114212	movie	O Quatrilho	O Quatrilho	0	1995	\N	92	Drama,Romance	6.8	1850	Brazil	2026-10-04
 tt0054177	movie	The Little Soldier	Le Petit Soldat	0	1963	\N	88	Drama,War	7.1	8924	France	2026-01-30
-tt0093748	movie	Planes, Trains & Automobiles	Planes, Trains & Automobiles	0	1987	\N	92	Comedy,Drama	7.6	185426	United States	2026-01-30
+tt0093748	movie	Planes, Trains & Automobiles	Planes, Trains & Automobiles	0	1987	\N	93	Comedy,Drama	7.6	185426	United States	2026-01-30
 tt0067482	movie	A New Leaf	A New Leaf	0	1971	\N	102	Comedy,Romance	7.3	9160	United States	2026-01-30
 tt0102237	movie	Kroll	Kroll	0	1991	\N	101	Action,Drama	6.8	1458	Poland	2026-10-04
 tt2406252	movie	Venus in Fur	La Vénus à la fourrure	0	2013	\N	96	Drama	7.1	22341	France,Poland	2026-01-30
@@ -3898,7 +3898,7 @@ tt43738631	movie	Maitreyaa	Maitreyaa	0	2026	\N	161	Drama	9.2	1125	\N	2026-11-22
 tt0056844	movie	When the Cat Comes	Az prijde kocour	0	1963	\N	104	Comedy,Family,Fantasy	7.2	2491	Czechoslovakia	2026-10-04
 tt3695244	movie	WARx2	WARx2	0	2014	\N	117	Comedy,Documentary	7.1	1177	United States	2026-10-04
 tt0056846	movie	Bay of Angels	La Baie des Anges	0	1963	\N	90	Drama,Romance	7.2	5051	France,Monaco	2026-10-04
-tt1446714	movie	Prometheus	Prometheus	0	2012	\N	124	Adventure,Mystery,Sci-Fi	7.0	710955	United Kingdom,United States	2026-01-30
+tt1446714	movie	Prometheus	Prometheus	0	2012	\N	124	Adventure,Sci-Fi	7.0	710955	United Kingdom,United States	2026-01-30
 tt0427309	movie	The Great Debaters	The Great Debaters	0	2007	\N	126	Biography,Drama,Romance	7.5	67164	United States	2026-01-30
 tt2310332	movie	The Hobbit: The Battle of the Five Armies	The Hobbit: The Battle of the Five Armies	0	2014	\N	144	Adventure,Fantasy	7.4	630408	New Zealand,United States	2026-01-30
 tt0044860	movie	The Lusty Men	The Lusty Men	0	1952	\N	113	Action,Drama,Sport	7.3	4196	United States	2026-10-04
@@ -8273,7 +8273,7 @@ tt3709344	movie	CityLights	City Lights	0	2014	\N	126	Drama,Thriller	7.3	5920	Ind
 tt0075029	movie	The Outlaw Josey Wales	The Outlaw Josey Wales	0	1976	\N	135	Drama,Western	7.8	88603	United States	2026-01-30
 tt0462322	movie	Grindhouse	Grindhouse	0	2007	\N	191	Horror,Thriller	7.5	198482	United States	2026-01-30
 tt0463650	movie	Pandippada	Pandippada	0	2005	\N	\N	Comedy	6.9	1279	India	2026-10-04
-tt19653180	movie	Leila's Brothers	Baradaran-e Leila	0	2022	\N	160	Drama	7.9	19816	Iran	2026-01-30
+tt19653180	movie	Leila's Brothers	Baradaran-e Leila	0	2022	\N	165	Drama	7.9	19816	Iran	2026-01-30
 tt37287335	movie	Obsession	Obsession	0	2025	\N	109	Fantasy,Horror,Thriller	7.8	447672	United States	2026-10-04
 tt0088323	movie	The NeverEnding Story	The Neverending Story	0	1984	\N	102	Adventure,Drama,Family	7.3	174006	Germany	2026-01-30
 tt0090636	movie	Love, the Magician	El amor brujo	0	1986	\N	100	Drama,Music	6.9	1104	Spain	2026-10-04
@@ -14066,7 +14066,7 @@ tt0059229	movie	Juliet of the Spirits	Giulietta degli spiriti	0	1965	\N	137	Come
 tt0062873	movie	The Young Girls of Rochefort	Les Demoiselles de Rochefort	0	1967	\N	125	Comedy,Drama,Musical	7.7	14247	France	2026-01-30
 tt13357492	movie	Hidden Waters	Rallalo Neeru	0	2020	\N	105	Drama	8.3	2065	India	2026-10-04
 tt0035279	movie	Saboteur	Saboteur	0	1942	\N	109	Drama,Thriller,War	7.1	30132	United States	2026-01-30
-tt1259521	movie	The Cabin in the Woods	The Cabin in the Woods	0	2011	\N	95	Drama,Horror,Mystery	7.0	500460	Canada,United States	2026-01-30
+tt1259521	movie	The Cabin in the Woods	The Cabin in the Woods	0	2011	\N	95	Horror,Mystery,Thriller	7.0	500460	Canada,United States	2026-01-30
 tt2140381	movie	Bald Mountain	Serra Pelada	0	2013	\N	120	Action,Crime,Drama	7.0	2322	Brazil	2026-10-04
 tt0074888	movie	The Best Way to Walk	La meilleure façon de marcher	0	1976	\N	85	Drama,Romance	7.1	1905	France	2026-10-04
 tt5638094	movie	Ma' Rosa	Ma' Rosa	0	2016	\N	110	Crime,Drama	6.9	1125	Philippines	2026-10-04

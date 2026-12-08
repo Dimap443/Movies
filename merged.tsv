@@ -1049,7 +1049,7 @@ tt0034891	movie	In Which We Serve	In Which We Serve	0	1942	\N	115	Drama,War	7.2	
 tt0116308	movie	Fire	Fire	0	1996	\N	104	Crime,Drama,Romance	7.1	6859	Canada,India	2026-01-30
 tt0780511	movie	Everybody's Fine	Everybody's Fine	0	2009	\N	99	Adventure,Drama	7.1	68383	Italy,United States	2026-01-30
 tt0034890	movie	In This Our Life	In This Our Life	0	1942	\N	97	Drama	7.3	5830	United States	2026-01-30
-tt0069518	movie	The New One-Armed Swordsman	Xin du bi dao	0	1971	\N	102	Action,Drama	7.1	1977	Hong Kong	2026-10-04
+tt0069518	movie	Triple Irons	Xin du bi dao	0	1971	\N	102	Action,Drama	7.1	1977	Hong Kong	2026-10-04
 tt0118971	movie	The Devil's Advocate	The Devil's Advocate	0	1997	\N	144	Drama,Fantasy,Mystery	7.5	456252	United States	2026-01-30
 tt5540188	movie	The Nile Hilton Incident	The Nile Hilton Incident	0	2017	\N	111	Crime,Drama,Mystery	6.8	10682	Denmark,Egypt,France,Germany,Morocco,Sweden	2026-01-30
 tt0032234	movie	The Bank Dick	The Bank Dick	0	1940	\N	72	Comedy	7.1	8359	United States	2026-01-30
@@ -9162,7 +9162,7 @@ tt0150980	movie	The Housemaid	Hanyeo	0	1960	\N	109	Crime,Drama,Horror	7.2	6872	S
 tt3715854	movie	Bakuman	Bakuman	0	2015	\N	119	Comedy,Drama	6.9	1930	Japan	2026-10-04
 tt0400585	movie	Vettam	Vettam	0	2004	\N	163	Comedy,Romance	7.4	1729	India	2026-10-04
 tt15944428	movie	Ghoomer	Ghoomer	0	2023	\N	135	Drama,Sport	7.5	12932	India	2026-01-30
-tt43636043	movie	Party Animals	Party Animals	0	2026	\N	133	Comedy	9.3	6393	India	2026-11-22
+tt43636043	movie	Party Animals	Party Animals	0	2026	\N	\N	Comedy	9.3	6393	India	2026-11-22
 tt0473604	movie	Anukokunda Oka Roju	Anukokunda Oka Roju	0	2005	\N	145	Mystery,Thriller	7.9	2012	India	2026-10-04
 tt30089457	movie	Ponman	Ponman	0	2025	\N	125	Comedy,Drama	7.5	10185	India	2026-01-30
 tt0413893	movie	The Taste of Tea	Cha no aji	0	2004	\N	143	Comedy,Fantasy	7.6	8256	Japan	2026-01-30
@@ -14277,6 +14277,7 @@ tt0034012	movie	Penny Serenade	Penny Serenade	0	1941	\N	119	Drama,Romance	7.1	90
 tt0061633	movie	Strange Voyage	El extraño viaje	0	1964	\N	92	Comedy,Crime	7.5	1896	Spain	2026-10-04
 tt0074937	movie	Murder by Death	Murder by Death	0	1976	\N	95	Comedy,Crime,Mystery	7.2	46592	United States	2026-01-30
 tt22248276	movie	Palazzina Laf	Palazzina Laf	0	2023	\N	99	Drama	6.9	1076	Italy	2026-10-04
+tt28240284	movie	To End All War: Oppenheimer & the Atomic Bomb	To End All War: Oppenheimer & the Atomic Bomb	0	2023	\N	87	Biography,Documentary,History	7.4	2950	United States	2026-12-08
 tt0046008	movie	The Living Desert	The Living Desert	0	1953	\N	69	Documentary,Family	7.3	2020	United States	2026-10-04
 tt0050987	movie	The Snow Queen	Snezhnaya koroleva	0	1957	\N	74	Adventure,Animation,Family	7.5	3727	Soviet Union	2026-10-04
 tt0050986	movie	Wild Strawberries	Smultronstället	0	1957	\N	92	Drama,Romance	8.1	126665	Sweden	2026-01-30

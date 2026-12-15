@@ -553,7 +553,7 @@ tt3253930	movie	Marshland	La isla mínima	0	2014	\N	105	Crime,Mystery,Thriller	7
 tt4504438	movie	Dream/Killer	Dream/Killer	0	2015	\N	106	Crime,Documentary	7.4	2245	United States	2026-10-04
 tt1756855	movie	Coyote vs. Acme	Coyote vs. Acme	0	2026	\N	103	Adventure,Animation,Comedy	7.2	56928	United States	2026-10-04
 tt0093185	movie	The Hidden	The Hidden	0	1987	\N	97	Crime,Horror,Sci-Fi	7.0	26479	United States	2026-01-30
-tt0372784	movie	Batman Begins	Batman Begins	0	2005	\N	140	Crime	8.2	1759266	United Kingdom,United States	2026-01-30
+tt0372784	movie	Batman Begins	Batman Begins	0	2005	\N	140	Action,Crime,Drama	8.2	1759266	United Kingdom,United States	2026-01-30
 tt38098022	movie	Uruttu Uruttu	Uruttu Uruttu	0	2025	\N	111	\N	7.8	1207	India	2026-10-04
 tt8108268	movie	The Tashkent Files	The Tashkent Files	0	2019	\N	134	Drama,Mystery,Thriller	8.0	39675	India	2026-01-30
 tt3697626	movie	A Hard Day	Kkeutkkaji ganda	0	2014	\N	111	Action,Crime,Thriller	7.2	19096	South Korea	2026-01-30
@@ -906,7 +906,7 @@ tt0334405	movie	Spellbound	Spellbound	0	2002	\N	97	Comedy,Documentary,Thriller	7
 tt30023796	movie	Under the Stars	Under stjernerne på himlen	0	2025	\N	106	Biography,Drama,Music	6.8	1173	Denmark	2026-10-04
 tt0056255	movie	Mr. Hobbs Takes a Vacation	Mr. Hobbs Takes a Vacation	0	1962	\N	116	Comedy,Family	6.8	6527	United States	2026-01-30
 tt0093209	movie	Hope and Glory	Hope and Glory	0	1987	\N	113	Comedy,Drama,Romance	7.3	16278	Australia,United Kingdom	2026-01-30
-tt12361974	movie	Zack Snyder's Justice League	Zack Snyder's Justice League	0	2021	\N	242	Adventure,Fantasy,Sci-Fi	7.9	484466	United States	2026-01-30
+tt12361974	movie	Zack Snyder's Justice League	Zack Snyder's Justice League	0	2021	\N	242	Action,Adventure,Fantasy	7.9	484466	United States	2026-01-30
 tt10443846	movie	Yeh Saali Aashiqui	Yeh Saali Aashiqui	0	2019	\N	137	Drama,Romance,Thriller	7.8	5200	India	2026-01-30
 tt0081230	movie	Night of the Juggler	Night of the Juggler	0	1980	\N	101	Action,Crime,Drama	6.9	2529	United States	2026-10-04
 tt0082562	movie	Madly in Love	Innamorato pazzo	0	1981	\N	102	Comedy,Romance	6.9	5295	Italy	2026-10-04
@@ -10920,7 +10920,7 @@ tt5606664	movie	Doctor Sleep	Doctor Sleep	0	2019	\N	152	Drama,Fantasy,Horror	7.3
 tt0039931	movie	Unconquered	Unconquered	0	1947	\N	146	Adventure,Drama,History	6.9	3392	United States	2026-10-04
 tt8443704	movie	Dear Ex	Shei xian ai shang ta de	0	2018	\N	100	Comedy,Drama,Romance	7.3	8250	Taiwan	2026-01-30
 tt1772250	movie	The Hidden Face	La cara oculta	0	2011	\N	97	Drama,Mystery,Thriller	7.3	50480	Colombia,Spain	2026-01-30
-tt22084616	movie	Spider-Man: Brand New Day	Spider-Man: Brand New Day	0	2026	\N	145	Action,Adventure	7.8	419761	Canada,Germany,United Kingdom,United States	2026-10-04
+tt22084616	movie	Spider-Man: Brand New Day	Spider-Man: Brand New Day	0	2026	\N	145	Action,Adventure,Fantasy	7.8	419761	Canada,Germany,United Kingdom,United States	2026-10-04
 tt0052918	movie	Imitation of Life	Imitation of Life	0	1959	\N	125	Drama	7.8	20334	United States	2026-01-30
 tt12187586	movie	Father Soldier Son	Father Soldier Son	0	2020	\N	99	Documentary,War	7.3	1121	United States	2026-10-04
 tt0158302	movie	Under the Sun	Under solen	0	1998	\N	130	Drama,Romance	6.8	3322	Sweden	2026-10-04
@@ -12033,7 +12033,7 @@ tt24226474	movie	Jigarthanda Double X	Jigarthanda DoubleX	0	2023	\N	172	Action,C
 tt3966544	movie	Lost Soul: The Doomed Journey of Richard Stanley's Island of Dr. Moreau	Lost Soul: The Doomed Journey of Richard Stanley's Island of Dr. Moreau	0	2014	\N	97	Adventure,Documentary	7.4	4931	United States	2026-10-04
 tt0037514	movie	Anchors Aweigh	Anchors Aweigh	0	1945	\N	140	Comedy,Fantasy,Musical	7.0	10194	United States	2026-01-30
 tt0037515	movie	And Then There Were None	And Then There Were None	0	1945	\N	97	Crime,Drama,Mystery	7.3	19132	United States	2026-01-30
-tt37501891	movie	ENE Repeat	ENE Repeat	0	2026	\N	155	Comedy	7.2	2156	India	2026-11-28
+tt37501891	movie	ENE Repeat	ENE Repeat	0	2026	\N	155	Comedy,Drama	7.2	2156	India	2026-11-28
 tt3700482	movie	Jhola	Jhola	0	2013	\N	90	Drama,History	7.8	1201	Nepal	2026-10-04
 tt2378401	movie	Meet the Patels	Meet the Patels	0	2014	\N	88	Animation,Comedy,Documentary	7.1	3690	United States	2026-10-04
 tt3474602	movie	Little Forest: Winter/Spring	Ritoru foresuto: Fuyu/Haru	0	2015	\N	120	Drama	7.6	3437	Japan	2026-10-04
@@ -12345,7 +12345,7 @@ tt0063834	movie	Zatoichi Challenged	Zatôichi chikemuri kaidô	0	1967	\N	87	Acti
 tt0206938	movie	A Greek Woman in the Harem	Mia Ellinida sto haremi	0	1971	\N	105	Comedy,Musical	6.9	1245	Greece	2026-10-04
 tt0087800	movie	A Nightmare on Elm Street	A Nightmare on Elm Street	0	1984	\N	91	Horror	7.4	300068	United States	2026-01-30
 tt0051851	movie	The Law Is the Law	La legge è legge	0	1958	\N	95	Comedy	7.3	1245	France,Italy	2026-10-04
-tt51200460	movie	Pyaade	Pyaade	0	2026	\N	\N	Crime,Drama,Mystery	7.2	2340	India	2026-12-15
+tt51200460	movie	Pyaade	Pyaade	0	2026	\N	125	Crime,Drama,Mystery	7.2	2340	India	2026-12-15
 tt3655972	movie	The Olive Tree	El olivo	0	2016	\N	100	Comedy,Drama	6.8	4058	Spain	2026-10-04
 tt0049537	movie	Flowing	Nagareru	0	1956	\N	117	Drama	7.5	1345	Japan	2026-10-04
 tt34425112	movie	The ShortCut	The ShortCut	0	2024	\N	138	Action	8.0	2116	\N	2026-10-04
@@ -14962,7 +14962,7 @@ tt0311289	movie	Holes	Holes	0	2003	\N	117	Adventure,Comedy,Drama	7.1	112784	Unit
 tt5557976	movie	Do Not Resist	Do Not Resist	0	2016	\N	72	Documentary	7.0	1185	United States	2026-10-04
 tt1720114	movie	Heleno	Heleno	0	2011	\N	116	Biography,Drama,Sport	6.9	1546	Brazil	2026-10-04
 tt4459156	movie	55 Steps	55 Steps	0	2017	\N	115	Biography,Drama	7.0	4158	United States	2026-10-04
-tt1345836	movie	The Dark Knight Rises	The Dark Knight Rises	0	2012	\N	164	Crime,Thriller	8.4	2043606	United Kingdom,United States	2026-01-30
+tt1345836	movie	The Dark Knight Rises	The Dark Knight Rises	0	2012	\N	164	Action,Crime,Drama	8.4	2043606	United Kingdom,United States	2026-01-30
 tt31648020	movie	The Last Dance	Po · Dei juk	0	2024	\N	126	Drama,Family	7.6	3794	Hong Kong	2026-10-04
 tt6857112	movie	Us	Us	0	2019	\N	116	Horror,Mystery,Thriller	6.8	404777	United States	2026-01-30
 tt1127715	movie	Sin Nombre	Sin nombre	0	2009	\N	96	Adventure,Crime,Drama	7.5	35304	Mexico,United Kingdom,United States	2026-01-30
@@ -17486,7 +17486,7 @@ tt29310002	movie	Cactus Pears	Sabar Bonda	0	2025	\N	112	Drama,Romance	7.4	1091	C
 tt1190536	movie	Black Dynamite	Black Dynamite	0	2009	\N	84	Action,Comedy	7.4	55108	United States	2026-01-30
 tt4994736	movie	My Mother's Wound	Annemin Yarasi	0	2016	\N	120	Drama,Mystery	7.3	4614	Turkey	2026-10-04
 tt0069280	movie	Slaughterhouse-Five	Slaughterhouse-Five	0	1972	\N	104	Comedy,Drama,Sci-Fi	6.8	15279	United States	2026-01-30
-tt0468569	movie	The Dark Knight	The Dark Knight	0	2008	\N	152	Crime,Thriller	9.1	3259608	United Kingdom,United States	2026-01-30
+tt0468569	movie	The Dark Knight	The Dark Knight	0	2008	\N	152	Action,Crime,Drama	9.1	3259608	United Kingdom,United States	2026-01-30
 tt2187248	movie	Thanga Meengal	Thanga Meengal	0	2013	\N	140	Drama,Family	7.9	1250	India	2026-10-04
 tt1190539	movie	The Chaser	Chugyeokja	0	2008	\N	125	Action,Crime,Drama	7.7	83914	South Korea	2026-01-30
 tt1213585	movie	Good Hair	Good Hair	0	2009	\N	96	Comedy,Documentary	6.9	6425	United States	2026-01-30

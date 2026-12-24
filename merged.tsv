@@ -6284,7 +6284,7 @@ tt5910280	movie	Tunnel	Teo-neol	0	2016	\N	126	Drama,Thriller	6.8	12504	South Kor
 tt1157549	movie	The Happiest Girl in the World	Cea mai fericita fata din lume	0	2009	\N	99	Comedy,Drama	6.9	1962	Romania	2026-10-04
 tt4188202	movie	Prophet's Prey	Prophet's Prey	0	2015	\N	101	Biography,Documentary,History	7.2	2120	United States	2026-10-04
 tt0331642	movie	Rasigan	Rasigan	0	1994	\N	140	Action,Romance	7.0	1049	India	2026-10-04
-tt0126838	movie	Green Fish	Chorok mulgogi	0	1997	\N	111	Crime,Drama	6.9	2939	South Korea	2026-10-04
+tt0126838	movie	Green Fish	Chologmulgogi	0	1997	\N	111	Crime,Drama	6.9	2939	South Korea	2026-10-04
 tt3810932	movie	Drushyam	Drushyam	0	2014	\N	150	Crime,Drama,Mystery	8.2	5948	India	2026-01-30
 tt10452480	movie	Kettiyollaanu Ente Maalakha	Kettiyollaanu Ente Maalakha	0	2019	\N	135	Comedy,Drama	7.5	2477	India	2026-10-04
 tt0028367	movie	Three Godfathers	Three Godfathers	0	1936	\N	81	Drama,Western	7.3	1249	United States	2026-10-04
@@ -7237,7 +7237,7 @@ tt4034354	movie	Swiss Army Man	Swiss Army Man	0	2016	\N	97	Comedy,Drama,Fantasy	
 tt15732324	movie	OMG 2	OMG 2	0	2023	\N	156	Comedy,Drama	7.5	48378	India	2026-01-30
 tt1846445	movie	A Cube of Sugar	Ye habe ghand	0	2011	\N	116	Comedy,Drama,Family	7.1	4636	Iran	2026-10-04
 tt37333137	movie	Main Vaapas Aaunga	Main Vaapas Aaunga	0	2026	\N	167	Comedy,Drama,History	7.9	14892	India	2026-10-04
-tt0066819	movie	The Beguiled	The Beguiled	0	1971	\N	105	Drama,Thriller,War	7.1	21673	United States	2026-01-30
+tt0066819	movie	The Beguiled	The Beguiled	0	1971	\N	105	Drama,Romance,Thriller	7.1	21673	United States	2026-01-30
 tt0486585	movie	Fuck	Fuck	0	2005	\N	93	Documentary	7.0	4353	United States	2026-10-04
 tt0485241	movie	Don't Worry, I'm Fine	Je vais bien, ne t'en fais pas	0	2006	\N	92	Drama	7.3	11886	France	2026-01-30
 tt0029870	movie	Angels with Dirty Faces	Angels with Dirty Faces	0	1938	\N	97	Crime,Drama,Film-Noir	7.8	25303	United States	2026-01-30
@@ -7925,7 +7925,7 @@ tt0775438	movie	Buy the Ticket, Take the Ride: Hunter S. Thompson on Film	Buy th
 tt0065666	movie	Pero the Lump's Gang	Druzba Pere Kvrzice	0	1970	\N	96	Adventure,Family	7.7	1150	Yugoslavia	2026-10-04
 tt0066997	movie	Directed by John Ford	Directed by John Ford	0	1971	\N	99	Biography,Documentary	7.7	1435	United States	2026-10-04
 tt27384970	movie	Chow Chow Bath	Chow Chow Bath	0	2024	\N	110	Comedy,Romance	7.7	1255	India	2026-10-04
-tt0066999	movie	Dirty Harry	Dirty Harry	0	1971	\N	102	Action,Crime,Thriller	7.7	184240	United States	2026-01-30
+tt0066999	movie	Dirty Harry	Dirty Harry	0	1971	\N	102	Action,Crime,Drama	7.7	184240	United States	2026-01-30
 tt0029923	movie	Block-Heads	Block-Heads	0	1938	\N	57	Comedy,Family,War	7.5	5087	United States	2026-10-04
 tt2265381	movie	Ishq	Ishq	0	2012	\N	160	Comedy,Romance	7.4	2621	India	2026-10-04
 tt0039396	movie	Framed	Framed	0	1947	\N	82	Crime,Drama,Film-Noir	6.9	3039	United States	2026-10-04
@@ -8208,7 +8208,7 @@ tt0028708	movie	Charlie Chan at the Olympics	Charlie Chan at the Olympics	0	1937
 tt3008014	movie	The Face Reader	Gwansang	0	2013	\N	140	Action,Drama,History	6.8	3320	South Korea	2026-10-04
 tt6731636	movie	New Trial	Jaesim	0	2017	\N	119	Crime,Drama	6.8	1538	South Korea	2026-10-04
 tt0028709	movie	Charlie Chan on Broadway	Charlie Chan on Broadway	0	1937	\N	68	Crime,Mystery	7.0	1785	United States	2026-10-04
-tt0065695	movie	L'enfance nue	L'enfance nue	0	1968	\N	83	Drama	7.4	2996	France	2026-10-04
+tt0065695	movie	Naked Childhood	L'enfance nue	0	1968	\N	83	Drama	7.4	2996	France	2026-10-04
 tt0075019	movie	Operation Daybreak	Operation: Daybreak	0	1975	\N	118	Drama,History,War	7.0	2740	Czechoslovakia,United States,Yugoslavia	2026-10-04
 tt0091983	movie	Something Wild	Something Wild	0	1986	\N	114	Comedy,Crime,Romance	6.9	24770	United States	2026-01-30
 tt0076348	movie	Madame Rosa	La vie devant soi	0	1977	\N	105	Comedy,Drama	7.2	2009	France	2026-10-04
@@ -17786,7 +17786,7 @@ tt0373856	movie	Gangaajal	Gangaajal	0	2003	\N	157	Action,Crime,Drama	7.8	19370	I
 tt0047945	movie	The Colditz Story	The Colditz Story	0	1955	\N	94	Drama,History,War	6.9	3582	United Kingdom	2026-10-04
 tt0072901	movie	The Twelve Tasks of Asterix	Les 12 travaux d'Astérix	0	1976	\N	82	Adventure,Animation,Comedy	7.7	22017	France,United Kingdom	2026-01-30
 tt0287457	movie	Genesis	Genesis	0	2004	\N	81	Documentary	7.1	1588	France,Italy	2026-10-04
-tt2466830	movie	The Short Game	The Short Game	0	2013	\N	99	Documentary,Sport	7.3	1815	United States	2026-10-04
+tt2466830	movie	The Short Game	The Short Game	0	2013	\N	99	Documentary,Family,Sport	7.3	1815	United States	2026-10-04
 tt4921860	movie	MSG 2 the Messenger	MSG 2 the Messenger	0	2015	\N	134	Comedy,Drama,Fantasy	6.9	8619	India	2026-01-30
 tt6156138	movie	37 Seconds	37 Seconds	0	2019	\N	115	Drama	7.4	3638	Japan	2026-10-04
 tt0019071	movie	The Last Command	The Last Command	0	1928	\N	88	Drama,Romance,War	7.9	5235	United States	2026-10-04

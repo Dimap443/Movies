@@ -6119,7 +6119,7 @@ tt0079907	movie	Siberiade	Sibiriada	0	1979	\N	275	Drama,History,Romance	7.9	2567
 tt10872600	movie	Spider-Man: No Way Home	Spider-Man: No Way Home	0	2021	\N	148	Action,Adventure,Fantasy	8.1	1100543	United States	2026-01-30
 tt27866781	movie	Kaalidhar Laapata	Kaalidhar Laapata	0	2025	\N	109	Comedy,Drama	7.5	10388	India	2026-01-30
 tt0477877	movie	Summer in Berlin	Sommer vorm Balkon	0	2005	\N	107	Drama	6.9	3296	Germany	2026-10-04
-tt0067900	movie	A Cop	Un flic	0	1972	\N	98	Crime,Thriller	7.0	12651	France,Italy	2026-01-30
+tt0067900	movie	A Cop	Un flic	0	1972	\N	98	Crime,Drama,Thriller	7.0	12651	France,Italy	2026-01-30
 tt0003014	movie	Ingeborg Holm	Ingeborg Holm	0	1913	\N	96	Drama	7.0	1656	Sweden	2026-10-04
 tt6997426	movie	Sad Hill Unearthed	Desenterrando Sad Hill	0	2017	\N	86	Documentary	7.4	2013	Spain	2026-10-04
 tt0043959	movie	Rawhide	Rawhide	0	1951	\N	89	Drama,Romance,Western	7.1	3808	United States	2026-10-04
@@ -12389,7 +12389,7 @@ tt0062518	movie	Zatoichi the Outlaw	Zatôichi rôyaburi	0	1967	\N	96	Action,Adve
 tt7979580	movie	The Mitchells vs. the Machines	The Mitchells vs the Machines	0	2021	\N	114	Adventure,Animation,Comedy	7.6	146813	Hong Kong,United States	2026-01-30
 tt0062519	movie	The Second Wife	Al-zawja al-thaniya	0	1967	\N	105	Drama	7.8	1114	Egypt	2026-10-04
 tt8465676	movie	Hannah Gadsby: Nanette	Hannah Gadsby: Nanette	0	2018	\N	69	Comedy,Documentary	8.1	14167	Australia	2026-12-13
-tt28089784	movie	Punjab '95	Satluj	0	2026	\N	169	Biography,Crime,Drama	8.7	107215	India	2026-10-04
+tt28089784	movie	Satluj	Satluj	0	2026	\N	169	Biography,Crime,Drama	8.7	107215	India	2026-10-04
 tt0063850	movie	If....	If....	0	1968	\N	111	Crime,Drama	7.4	26794	United Kingdom	2026-01-30
 tt0120176	movie	The Spanish Prisoner	The Spanish Prisoner	0	1997	\N	110	Drama,Mystery,Thriller	7.1	26736	United States	2026-01-30
 tt0051878	movie	The Long, Hot Summer	The Long, Hot Summer	0	1958	\N	115	Drama	7.3	13964	United States	2026-01-30
@@ -12553,7 +12553,7 @@ tt32020404	movie	The Commandant's Shadow	The Commandant's Shadow	0	2024	\N	103	D
 tt0194378	movie	Silvia Prieto	Silvia Prieto	0	1999	\N	92	Comedy,Drama	6.8	2255	Argentina	2026-10-04
 tt0203019	movie	Men of Honor	Men of Honor	0	2000	\N	129	Biography,Drama	7.2	132475	United States	2026-01-30
 tt26581740	movie	Weapons	Weapons	0	2025	\N	128	Horror,Mystery	7.4	435278	United States	2026-01-30
-tt2545118	movie	Blackfish	Blackfish	0	2013	\N	83	Documentary,Drama,Thriller	8.1	77468	United States	2026-01-30
+tt2545118	movie	Blackfish	Blackfish	0	2013	\N	83	Documentary,Drama,Horror	8.1	77468	United States	2026-01-30
 tt43730020	movie	Yamudu	Yamudu	0	2026	\N	122	Thriller	9.1	1540	\N	2026-10-04
 tt0038948	movie	Sister Kenny	Sister Kenny	0	1946	\N	116	Biography,Drama	7.2	1381	United States	2026-10-04
 tt0120070	movie	Savior	Savior	0	1998	\N	103	Drama,War	7.2	12332	Federal Republic of Yugoslavia,United States	2026-01-30
